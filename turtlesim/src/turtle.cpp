@@ -290,9 +290,10 @@ bool Turtle::update(
   if (pos_.x() < 0 || pos_.x() > canvas_width ||
     pos_.y() < 0 || pos_.y() > canvas_height)
   {
+    // pos_ has y going down, from the top of the window: print the turtle coordinates
     RCLCPP_WARN(
       nh_->get_logger(), "Oh no! I hit the wall! (Clamping from [x=%f, y=%f])",
-      pos_.x(), pos_.y());
+      pos_.x(), canvas_height - pos_.y());
   }
 
   pos_.setX(
