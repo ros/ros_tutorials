@@ -66,9 +66,6 @@ public:
     reset_client_ = this->create_client<std_srvs::srv::Empty>("reset");
 
     timer_ = this->create_wall_timer(std::chrono::milliseconds(16), [this]() {timerCallback();});
-
-    auto empty = std::make_shared<std_srvs::srv::Empty::Request>();
-    reset_result_ = reset_client_->async_send_request(empty).future;
   }
 
 private:
@@ -166,7 +163,23 @@ private:
 
   void timerCallback()
   {
-    if (!reset_result_.valid()) {
+    // Reset the simulator once its service is available: a request sent before
+    // the service is discovered is lost. Then start from the first pose received
+    // after the reset.
+    if (!reset_sent_) {
+      if (reset_client_->service_is_ready()) {
+        auto empty = std::make_shared<std_srvs::srv::Empty::Request>();
+        reset_client_->async_send_request(
+          empty, [this](rclcpp::Client<std_srvs::srv::Empty>::SharedFuture) {
+            reset_done_ = true;
+            first_pose_set_ = false;
+          });
+        reset_sent_ = true;
+      }
+      return;
+    }
+
+    if (!reset_done_) {
       return;
     }
 
@@ -204,12 +217,13 @@ private:
   turtlesim_msgs::msg::Pose goal_pose_;
   bool first_goal_set_ = false;
   bool first_pose_set_ = false;
+  bool reset_sent_ = false;
+  bool reset_done_ = false;
   State state_ = State::FORWARD;
 
   rclcpp::Publisher<geometry_msgs::msg::Twist>::SharedPtr twist_pub_;
   rclcpp::Subscription<turtlesim_msgs::msg::Pose>::SharedPtr pose_sub_;
   rclcpp::Client<std_srvs::srv::Empty>::SharedPtr reset_client_;
-  rclcpp::Client<std_srvs::srv::Empty>::SharedFuture reset_result_;
   rclcpp::TimerBase::SharedPtr timer_;
 };
 
