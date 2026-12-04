@@ -318,5 +318,4 @@ The `launch tutorial <https://docs.ros.org/en/rolling/Developer-Tools/Launch/Cre
 ----------------
 
 * ``color_sensor`` gives (255, 255, 255) where there is no trail, instead of the background color.
-* ``draw_square`` computes its first goal before the reset is done: if ``turtle1`` is not in the center when it starts, the turtle can't reach the goal and gets stuck against a wall.
 * The ``Oh no! I hit the wall!`` warning prints the position with y going down, from the top of the window, instead of the coordinates of the turtle.
