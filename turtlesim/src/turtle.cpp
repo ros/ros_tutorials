@@ -317,6 +317,17 @@ bool Turtle::update(
   {
     auto color = std::make_unique<turtlesim_msgs::msg::Color>();
     QRgb pixel = path_image.pixel((pos_ * meter_).toPoint());
+    if (qAlpha(pixel) == 0) {
+      // No trail under the turtle: the path image is transparent there, and
+      // the turtle sees the background, which is drawn from the parameters
+      int r = 0;
+      int g = 0;
+      int b = 0;
+      nh_->get_parameter("background_r", r);
+      nh_->get_parameter("background_g", g);
+      nh_->get_parameter("background_b", b);
+      pixel = qRgb(r, g, b);
+    }
     color->r = qRed(pixel);
     color->g = qGreen(pixel);
     color->b = qBlue(pixel);

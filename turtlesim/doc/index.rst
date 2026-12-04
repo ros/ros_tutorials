@@ -71,7 +71,7 @@ Each turtle has its own topics, services and action, under its name; the service
 **Published topics**, for each turtle, at about 62 Hz:
 
 * ``<turtle>/pose`` (``turtlesim_msgs/msg/Pose``): position, orientation and velocities of the turtle.
-* ``<turtle>/color_sensor`` (``turtlesim_msgs/msg/Color``): color of the trail under the turtle.
+* ``<turtle>/color_sensor`` (``turtlesim_msgs/msg/Color``): color under the turtle: its trail, or the background.
 
 The topics are reliable, with a history of 7 messages.
 
