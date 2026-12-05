@@ -1,0 +1,16 @@
+## This 'attic section' self-identifies this as a rosdoc2 config file.
+type: 'rosdoc2 config'
+version: 1
+
+---
+
+settings:
+    generate_package_index: true
+    always_run_doxygen: false
+    always_run_sphinx_apidoc: false
+builders:
+    ## The headers are not installed: only the executables are documented.
+    - sphinx: {
+        name: 'turtlesim',
+        output_dir: ''
+    }
