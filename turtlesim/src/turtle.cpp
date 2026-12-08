@@ -130,9 +130,7 @@ void Turtle::velocityCallback(const geometry_msgs::msg::Twist::ConstSharedPtr ve
   lin_vel_x_ = vel->linear.x;
   bool holonomic = false;
   nh_->get_parameter_or("holonomic", holonomic, false);
-  if (holonomic) {
-    lin_vel_y_ = vel->linear.y;
-  }
+  lin_vel_y_ = holonomic ? vel->linear.y : 0.0;
   ang_vel_ = vel->angular.z;
 
   // Abort any active action
