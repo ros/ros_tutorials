@@ -2,6 +2,13 @@
 Changelog for package turtlesim
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.10.10 (2026-12-08)
+--------------------
+
+* Add ``rosdoc2`` documentation for ``turtlesim`` (`#218 <https://github.com/ros/ros_tutorials/issues/218>`_) (`#229 <https://github.com/ros/ros_tutorials/issues/229>`_)
+* Remove unused ``turtlesim/src/turtlesim/__init__.py`` (`#219 <https://github.com/ros/ros_tutorials/issues/219>`_) (`#224 <https://github.com/ros/ros_tutorials/issues/224>`_)
+* Contributors: Alejandro Hernández Cordero
+
 1.10.9 (2026-05-12)
 -------------------
 * Add icon for Lyrical Luth (`#196 <https://github.com/ros/ros_tutorials/issues/196>`_) (`#197 <https://github.com/ros/ros_tutorials/issues/197>`_)
