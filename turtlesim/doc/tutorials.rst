@@ -101,7 +101,7 @@ Stop it with ``Ctrl+C``, and drive the turtle in a circle by publishing velocity
 The turtle stops 1 second after the last command: stop the publisher with ``Ctrl+C`` and the turtle stops.
 With ``--once`` instead of ``--rate 1``, it moves for 1 second.
 
-``color_sensor`` gives the color of the trail under the turtle.
+``color_sensor`` gives the color under the turtle: the background, (69, 86, 255) by default, or a trail.
 On its own trail, it is the color of the pen, (179, 184, 255) by default:
 
 .. code-block:: console
@@ -313,8 +313,3 @@ Both turtles move the same way, and have the same pose:
    ...
 
 The `launch tutorial <https://docs.ros.org/en/rolling/Developer-Tools/Launch/Creating-Launch-Files.html>`_ starts the same nodes from a single launch file.
-
-10. Known issues
-----------------
-
-* ``color_sensor`` gives (255, 255, 255) where there is no trail, instead of the background color.
