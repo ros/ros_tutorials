@@ -313,9 +313,3 @@ Both turtles move the same way, and have the same pose:
    ...
 
 The `launch tutorial <https://docs.ros.org/en/rolling/Developer-Tools/Launch/Creating-Launch-Files.html>`_ starts the same nodes from a single launch file.
-
-10. Known issues
-----------------
-
-* ``draw_square`` computes its first goal before the reset is done: if ``turtle1`` is not in the center when it starts, the turtle can't reach the goal and gets stuck against a wall.
-* The ``Oh no! I hit the wall!`` warning prints the position with y going down, from the top of the window, instead of the coordinates of the turtle.
