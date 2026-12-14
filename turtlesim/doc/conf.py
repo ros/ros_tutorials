@@ -27,12 +27,6 @@ extensions = [
 source_suffix = '.rst'
 master_doc = 'index'
 
-# rosdoc2 adds these files to the documentation: they would duplicate the pages
-# of this package. 'generated' is the C++ API that rosdoc2 extracts from the
-# headers: they are internal to turtlesim_node and not installed.
-exclude_patterns = ['user_docs', 'user_docs.rst', 'user_docs_tutorials.rst',
-                    '__readme_include.rst', 'generated']
-
 # -- Project information -----------------------------------------------------
 
 project = 'turtlesim'

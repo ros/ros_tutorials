@@ -26,9 +26,7 @@ Follow :doc:`tutorials` to use every interface of ``turtlesim`` step by step.
 .. toctree::
    :maxdepth: 2
 
-   self
    tutorials
-   Package information </standards>
 
 1. Executables
 --------------
