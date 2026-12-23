@@ -2,8 +2,8 @@
 Changelog for package turtlesim
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.11.5 (2026-12-23)
+-------------------
 * Report the background color in the turtlesim color sensor (`#220 <https://github.com/ros/ros_tutorials/issues/220>`_)
   Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
 * Reset turtlesim before drawing the square (`#221 <https://github.com/ros/ros_tutorials/issues/221>`_)

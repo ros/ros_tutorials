@@ -2,8 +2,8 @@
 Changelog for package turtlesim_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.11.5 (2026-12-23)
+-------------------
 * Remove ADD_LINTER_TESTS from generated-code lint on interface packages (`#212 <https://github.com/ros/ros_tutorials/issues/212>`_)
   rosidl_generate_interfaces(... ADD_LINTER_TESTS) makes the generator
   lint its own generated C/C++/Python message bindings (cpplint,
