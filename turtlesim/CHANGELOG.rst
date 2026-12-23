@@ -2,6 +2,20 @@
 Changelog for package turtlesim
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Report the background color in the turtlesim color sensor (`#220 <https://github.com/ros/ros_tutorials/issues/220>`_)
+  Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+* Reset turtlesim before drawing the square (`#221 <https://github.com/ros/ros_tutorials/issues/221>`_)
+  Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+* Print turtle coordinates in the turtlesim wall warning (`#222 <https://github.com/ros/ros_tutorials/issues/222>`_)
+  Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+* Add rosdoc2 documentation for turtlesim (`#218 <https://github.com/ros/ros_tutorials/issues/218>`_)
+* Remove unused turtlesim/src/turtlesim/__init_\_.py (`#219 <https://github.com/ros/ros_tutorials/issues/219>`_)
+  It is an empty leftover from ROS 1: it is not installed or imported.
+  Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+* Contributors: Alejandro Hernández Cordero
+
 1.11.4 (2026-10-22)
 -------------------
 * Include missing dependency (`#206 <https://github.com/ros/ros_tutorials/issues/206>`_)
